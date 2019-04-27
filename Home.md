@@ -1,61 +1,49 @@
 Welcome to the aaa wiki!
 <?php
-// Hello Php World 2019/03/27
+// Hello Php World 2018/12/25
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" id="leonardito.com">
+<!-- first -->
 <head>
-<title>Leonardito.com,All included hotels,travel caribbean,mexico,D.R.,cuba,poland</title>
-<meta name="description" content="Leonardito.com,All included hotels,travel caribbean,mexico,D.R.,cuba,poland" />
-<meta name="keywords" content="Leonardito.com,All included hotels,travel caribbean,mexico,D.R.,cuba,poland" />
-<!--  created 1996-10-10 -->
+<title>polish links,poland,warsaw,lotnictwo polskie,leonardito.com</title>
+<meta name="description" content="polish links,poland,warsaw,lotnictwo polskie,leonardito.com" />
+<meta name="keywords" content="polish links,poland,warsaw,lotnictwo polskie,leonardito.com" />
+<!--  created 2018/01/01 -->
 
-<meta charset="utf-8" />
-<link rel="shortcut icon" href="../favicon.ico" />
-<script src="../swfobject.js"></script>
-<meta name="author" content="leonardito" />
-<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" /> 
-<meta name="google-site-verification" content="pPmHvDl3L5VpHbxa1F7NznccyZRH2Kx3QYLkkYjh0-g" />
-
+<!--  this script below is not required -->
+<!--
 <script type="text/javascript">
-tday=new Array("Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday");
-tmonth=new Array("January","February","March","April","May","June","July","August","September","October","November","December");
 
-function GetClock(){
-var d=new Date();
-var nday=d.getDay(),nmonth=d.getMonth(),ndate=d.getDate(),nyear=d.getYear();
-if(nyear<1000) nyear+=1900;
-var nhour=d.getHours(),nmin=d.getMinutes(),nsec=d.getSeconds();
-if(nmin<=9) nmin="0"+nmin
-if(nsec<=9) nsec="0"+nsec;
-
-document.getElementById('clockbox').innerHTML=""+tday[nday]+", "+tmonth[nmonth]+" "+ndate+", "+nyear+" "+nhour+":"+nmin+":"+nsec+"";
+function show(id)
+{
+	document.getElementById(id).style.display="";
+}
+function hide(id)
+{ 
+	document.getElementById(id).style.display="none";
 }
 
-window.onload=function(){
-GetClock();
-setInterval(GetClock,1000);
-}
-</script>
+</script> //-->
 
 <!--   cominclvacfiles  -->
 <? include("../cominclvacfiles.php"); ?>
 <br>
 <!-- fourth main part specific to site -->
-
+.<br>
+<img src="polishflag.gif" width="100" height="62" alt="polishflag">
+&nbsp;&nbsp;
+Links to some Polish Sites
+&nbsp;&nbsp;
+<img src="polishflag.gif" width="100" height="62" alt="polishflag"><br>
+<br>
 <img src="ip.php"><br>
+<br>
 <?php
 $ip=@$REMOTE_ADDR;
-echo "<b> $ip</b>";?>
-<div class="col1">
-<h2>What time is it ?</h2>
-<pre>it's</pre>
-<div id="clockbox"></div>
-<br>
-<a href="http://leonardito.com/polandn/polandhistory.php">Short History of Poland</a><br>
-<br>
-</div>
+echo "<b> $ip</b>";
+?>
+<a href="/polandn/polandhistory.php">Short History of Poland</a><br>
 <br>
 <!--
 note: ip is in program ip.php
@@ -68,13 +56,13 @@ note: ip is in program ip.php
 <img style="display:none" id="theImage5" src="szybow.gif" width="170" height="120" alt="lot"></a><br>-->
 <!--<a href="http://leonardito.com/polandn/lotniczy.php">D A W N Y ... L O T N I C Z Y</a><br>-->
 <!--<img src="szybow.gif"width="170"height="120"alt="szybow"><br>-->
-
 <a href="/polandn/lotniczy.php">
 						   <img src="szybow.gif" width="170" height="110" alt="br109l"
 						   onmouseover="this.src='mig29-1x.jpg'"
 						   onmouseout="this.src='szybow.gif'"><br>
 Dawny Wydzial L O T N I C Z Y</a><br>
 <br>
+<a href="/polandn/stolat.php">100 Lat Lotnictwa Polskiego 1918-2018.</a><br>
 <br>
 <a href="http://www.meil.pw.edu.pl/">Wydział Mechaniczny Energetyki i Lotnictwa</a><br>
 <a href="https://www.pw.edu.pl/">Politechnika Warszawska</a><br>
@@ -99,9 +87,13 @@ click above and check.</a><br>
 <!-- coutry and code removed because the ip2 table is gone
 see pollinkwithvisitors-->
 <br>
-.<br>
+<a href="http://www.w3.org/html/logo/">
+<img src="https://www.w3.org/html/logo/badge/html5-badge-h-css3-semantics.png" width="165" height="64" alt="HTML5 Powered with CSS3 / Styling, and Semantics" title="HTML5 Powered with CSS3 / Styling, and Semantics"></a><br>
+<br>
+* * * * *<br>
+<br>
 <audio style="width:240px;height:30px;" controls="controls" preload="auto" controlsList="nodownload" autoplay>
-<source src="/mymusiclyrics/PiratesOfTheCaribbeanJarrodRadnich.mp3" type="audio/mpeg">
+<source src="/mymusiclyrics/Pamietaszbylajesien.mp3" type="audio/mpeg">
 Your browser does not support the audio element.</audio><br>
 <br>
 </div> <!-- end #container -->
