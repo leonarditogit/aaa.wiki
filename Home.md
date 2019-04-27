@@ -767,7 +767,7 @@ Your browser does not support the audio element.</audio><br>
 </div> <!-- end 'container' -->
 </div> <!-- end #content -->
 <div id="footer">
-<? include("../footerwithdb.php"); ?>
+
 </div> <!-- end #footer -->
 </div> <!-- End #wrapper -->
 </body></html>
