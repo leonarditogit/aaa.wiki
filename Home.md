@@ -25,10 +25,11 @@ Links to some Polish Sites
 
 <br>
 
+
 <a href="http://leonardito.com/polandn/polandhistory.php">Short History of Poland</a><br>
 <br>
 
-
+<a href="http://leonardito.com/index.php">index</a><br>
 
 <a href="http://leonardito.com/polandn/lotniczy.php">D A W N Y ... L O T N I C Z Y</a><br>
 
