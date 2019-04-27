@@ -53,7 +53,7 @@ echo "<b> $ip</b>";?>
 <pre>it's</pre>
 <div id="clockbox"></div>
 <br>
-<a href="/polandn/polandhistory.php">Short History of Poland</a><br>
+<a href="http://leonardito.com/polandn/polandhistory.php">Short History of Poland</a><br>
 <br>
 </div>
 <br>
