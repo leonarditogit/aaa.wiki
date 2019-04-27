@@ -62,34 +62,14 @@ note: ip is in program ip.php
 						   onmouseout="this.src='szybow.gif'"><br>
 Dawny Wydzial L O T N I C Z Y</a><br>
 <br>
-<a href="/polandn/stolat.php">100 Lat Lotnictwa Polskiego 1918-2018.</a><br>
-<br>
+
 <a href="http://www.meil.pw.edu.pl/">Wydział Mechaniczny Energetyki i Lotnictwa</a><br>
-<a href="https://www.pw.edu.pl/">Politechnika Warszawska</a><br>
-<a href="http://www.uw.edu.pl/">Universyted Warszawski</a><br>
+
 <br>
-<a href="http://www.zw.com.pl/">Zycie Warszawy</a><br>
-<a href="https://www.rp.pl/">Rzeczpospolita</a><br>
-<!--<a href="http://wp.cnt.pl">Wirtualna Polska</a><br>-->
+
+
 <br>
-<a href="http://open.fm/player/">open.fm</a><br>
-<a href="https://www.wakacje.pl/forum/na-kazdy-temat-ii">Wakacje-Forum</a><br>
-<br>
-<a href="/guestn/guestlink.php">Guest Links</a><br>
-<br>
-<a href="/spasongsn/unknownbeach.php"><img src="/esm02page.jpg" width="300" height="50" alt="esm02page"><br>
-and N O W<br>
-do you know your B E A C H E S in Caribbean,<br>
-click above and check.</a><br>
-<!--
-<a href="http://www.geocities.com/lcupryk/">
-<img src="option1.gif"alt="option1"></a><br>-->
-<!-- coutry and code removed because the ip2 table is gone
-see pollinkwithvisitors-->
-<br>
-<a href="http://www.w3.org/html/logo/">
-<img src="https://www.w3.org/html/logo/badge/html5-badge-h-css3-semantics.png" width="165" height="64" alt="HTML5 Powered with CSS3 / Styling, and Semantics" title="HTML5 Powered with CSS3 / Styling, and Semantics"></a><br>
-<br>
+
 * * * * *<br>
 <br>
 <audio style="width:240px;height:30px;" controls="controls" preload="auto" controlsList="nodownload" autoplay>
