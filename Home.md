@@ -1,7 +1,5 @@
 Welcome to the aaa wiki!
-<?php
-// Hello Php World 2018/12/25
-?>
+
 <!DOCTYPE html>
 <html lang="en" id="leonardito.com">
 <!-- first -->
@@ -29,7 +27,11 @@ Links to some Polish Sites
 <a href="http://leonardito.com/polandn/polandhistory.php">Short History of Poland</a><br>
 <br>
 
-<a href="http://leonardito.com/index.php">index</a><br>
+<a href="https://leonardito.com/index.php">INDEX</a><br>
+
+<a href="https://leonardito.com/bahromabou1904n/bahromabou1904.php">Bahromabou</a><br>
+
+
 
 <a href="http://leonardito.com/polandn/lotniczy.php">D A W N Y ... L O T N I C Z Y</a><br>
 
