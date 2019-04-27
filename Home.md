@@ -21,7 +21,7 @@ Welcome to the aaa wiki!
 &nbsp;&nbsp;
 Links to some Polish Sites
 &nbsp;&nbsp;
-<img src="http://leonardito.com/spanishflag.gif" width="100" height="62" alt="spanishflag"><br>
+<img src="http://leonardito.com/polishflag.gif" width="100" height="62" alt="stadion24"><br>
 
 <br>
 
