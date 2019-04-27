@@ -11,23 +11,9 @@ Welcome to the aaa wiki!
 <meta name="keywords" content="polish links,poland,warsaw,lotnictwo polskie,leonardito.com" />
 <!--  created 2018/01/01 -->
 
-<!--  this script below is not required -->
-<!--
-<script type="text/javascript">
-
-function show(id)
-{
-	document.getElementById(id).style.display="";
-}
-function hide(id)
-{ 
-	document.getElementById(id).style.display="none";
-}
-
-</script> //-->
 
 <!--   cominclvacfiles  -->
-<? include("../cominclvacfiles.php"); ?>
+<? include("http://leonardito.com/cominclvacfiles.php"); ?>
 <br>
 <!-- fourth main part specific to site -->
 .<br>
@@ -35,7 +21,7 @@ function hide(id)
 &nbsp;&nbsp;
 Links to some Polish Sites
 &nbsp;&nbsp;
-<img src="polishflag.gif" width="100" height="62" alt="polishflag"><br>
+<img src="http://leonardito.com/polishflag.gif" width="100" height="62" alt="polishflag"><br>
 
 <br>
 
