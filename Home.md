@@ -31,6 +31,8 @@ Links to some Polish Sites
 
 
 <a href="http://leonardito.com/polandn/lotniczy.php">D A W N Y ... L O T N I C Z Y</a><br>
+
+<img src="http://leonardito.com/polishflag.gif" width="100" height="62" alt="polishflag">
 <img src="http://leonardito.com/polandn/szybow.gif" width="170" height="110" alt="br109l"
 <br>
 <a href="http://www.meil.pw.edu.pl/">Wydział Mechaniczny Energetyki i Lotnictwa</a><br>
