@@ -31,32 +31,22 @@ function hide(id)
 <br>
 <!-- fourth main part specific to site -->
 .<br>
-<img src="polishflag.gif" width="100" height="62" alt="polishflag">
+<img src="http://leonardito.com/polishflag.gif" width="100" height="62" alt="polishflag">
 &nbsp;&nbsp;
 Links to some Polish Sites
 &nbsp;&nbsp;
 <img src="polishflag.gif" width="100" height="62" alt="polishflag"><br>
+
 <br>
-<img src="ip.php"><br>
+
+<a href="http://leonardito.com/polandn/polandhistory.php">Short History of Poland</a><br>
 <br>
-<?php
-$ip=@$REMOTE_ADDR;
-echo "<b> $ip</b>";
-?>
-<a href="/polandn/polandhistory.php">Short History of Poland</a><br>
-<br>
-<!--
-note: ip is in program ip.php
-<img src="/miscn/ip.php">-->
-<!--  <hr width="45%">-->
-<!--
-<onmouseover="show('theImage5')" onmouseout="hide('theImage5')">
-<a href="/polandn/lotniczy.php">-->
-<!--
-<img style="display:none" id="theImage5" src="szybow.gif" width="170" height="120" alt="lot"></a><br>-->
-<!--<a href="http://leonardito.com/polandn/lotniczy.php">D A W N Y ... L O T N I C Z Y</a><br>-->
-<!--<img src="szybow.gif"width="170"height="120"alt="szybow"><br>-->
-<a href="/polandn/lotniczy.php">
+
+
+
+<a href="http://leonardito.com/polandn/lotniczy.php">D A W N Y ... L O T N I C Z Y</a><br>
+<img src="http://leonardito.com/"width="170"height="120"alt="szybow"><br>
+<a href="http://leonardito.com/polandn/lotniczy.php">
 						   <img src="szybow.gif" width="170" height="110" alt="br109l"
 						   onmouseover="this.src='mig29-1x.jpg'"
 						   onmouseout="this.src='szybow.gif'"><br>
