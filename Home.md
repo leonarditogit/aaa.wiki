@@ -26,7 +26,6 @@ Welcome to the aaa wiki!
 </div> <!-- end #content -->
 <div id="footer">
 <a href="http://leonardito.com">
-<img src="/ppr0186xfooter.jpg" alt="ppr0186xfooter"><br>
 Travel with us to other places.</a><br>
 or<br>
 <br>
