@@ -25,9 +25,6 @@ Welcome to the aaa wiki!
 <div class="container">
 
 <a href="https://leonardito.com/indexred.php">INDEX RED</a><br>
-
-<div class="fb-share-button" data-href="https://facebook.com/plugins/like.php?" data-width="200" data-type="button_count"></div><br>
-<br>
 <br>	
 <a href="#">back to top</a>		
 <h5>Copyright 1996-2017. Leonardito. All rights reserved.</h5>
