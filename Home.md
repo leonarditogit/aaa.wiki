@@ -33,6 +33,32 @@ or<br>
 </a><br>
 Click above and see other visitors on this site.<br>
 <br>
+<div class="fixed">
+<img src="../ip.php" alt="ip"><br>
+<a href="/gstbwithcap/html-contact-gstbform.php">
+<img src="../email36.jpg" width="48" height="36" alt="email"></a><br>
+Questions,<br>
+comments,<br>
+just mail it.<br>
+<br>
+<div class="fb-share-button" data-href="https://facebook.com/plugins/like.php?" data-width="200" data-type="button_count"></div><br>
+<br>
+</div>	
+</div>
+<br>	
+<a href="#">back to top</a>		
+<h5>Copyright 1996-2017. Leonardito. All rights reserved.</h5>
+</div>
+</div> <!-- end 'container' -->
+</div> <!-- end #content -->
+
+<p>
+<a href="http://jigsaw.w3.org/css-validator/check/referer">
+    <img style="border:0;width:88px;height:31px"
+        src="http://jigsaw.w3.org/css-validator/images/vcss-blue"
+        alt="Valid CSS!" />
+    </a>
+</p>
 
 <a href="http://leonardito.com/dropdnmenu/dropdnmenuloc.php">
 <img src="../len36.jpg" width="36" height="36" alt="len"></a><br>
