@@ -14,7 +14,7 @@ Welcome to the aaa wiki!
 <meta http-equiv="X-UA-Compatible" content="chrome=1" />
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" /> 
 
-<link rel="stylesheet" href="https://leonardito.com/styledropdnmenu.css" type="text/css" />
+<link rel="stylesheet" href="https://leonardito.com/styleall.css" type="text/css" />
 <meta name="author" content="leonardito.com" />
 <meta name="google-site-verification" content="pPmHvDl3L5VpHbxa1F7NznccyZRH2Kx3QYLkkYjh0-g" />
 <br>
