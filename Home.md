@@ -29,9 +29,6 @@ Welcome to the aaa wiki!
 </div> <!-- end #container -->
 </div> <!-- end #content -->
 <div id="footer">
-<a href="http://leonardito.com">
-Travel with us to other places.</a><br>
-or<br>
 <br>
 <a target="_blank" href="http://www3.clustrmaps.com/counter/maps.php?url=http://leonardito.com" id="clustrMapsLink"><img src="http://www3.clustrmaps.com/counter/index2.php?url=http://leonardito.com" alt="" />
 </a><br>
