@@ -1,56 +1,27 @@
 Welcome to the aaa wiki!
 
 <!DOCTYPE html>
-<html lang="en" id="leonardito.com">
+<html lang="en" id="leonardito.com" />
 <!-- first -->
 <head>
-<title>polish links,poland,warsaw,lotnictwo polskie,leonardito.com</title>
-<meta name="description" content="polish links,poland,warsaw,lotnictwo polskie,leonardito.com" />
-<meta name="keywords" content="polish links,poland,warsaw,lotnictwo polskie,leonardito.com" />
-<!--  created 2018/01/01 -->
+<title>Leonardito.com,All included hotels,travel caribbean,mexico,D.R.,cuba</title>
+<meta name="description" content="Leonardito.com,All included hotels,travel caribbean,mexico,D.R.,cuba" />
+<meta name="keywords" content="Leonardito.com,All included hotels,travel caribbean,mexico,D.R.,cuba" />
+<!--  created 1996-10-10 -->
 
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 
-<!--   cominclvacfiles  -->
-<? include("http://leonardito.com/cominclvacfiles.php"); ?>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <br>
-<!-- fourth main part specific to site -->
-.<br>
-<img src="http://leonardito.com/polishflag.gif" width="100" height="62" alt="polishflag">
-&nbsp;&nbsp;
-Links to some Polish Sites
-&nbsp;&nbsp;
-<img src="http://leonardito.com/polishflag.gif" width="100" height="62" alt="stadion24"><br>
+</head><body>
+<div id="wrapper">
+<div id="content">
+<div class="container">
 
-<br>
+<a href="https://leonardito.com/indexred.php">INDEX RED</a><br>
 
 
-<a href="http://leonardito.com/polandn/polandhistory.php">Short History of Poland</a><br>
-<br>
-
-<a href="https://leonardito.com/index.php">INDEX</a><br>
-
-<a href="https://leonardito.com/bahromabou1904n/bahromabou1904.php">Bahromabou</a><br>
-
-
-
-<a href="http://leonardito.com/polandn/lotniczy.php">D A W N Y ... L O T N I C Z Y</a><br>
-
-<img src="http://leonardito.com/polishflag.gif" width="100" height="62" alt="polishflag">
-<img src="http://leonardito.com/polandn/szybow.gif" width="170" height="110" alt="br109l"
-<br>
-<a href="http://www.meil.pw.edu.pl/">Wydział Mechaniczny Energetyki i Lotnictwa</a><br>
-
-<br>
-
-
-<br>
-
-* * * * *<br>
-<br>
-<audio style="width:240px;height:30px;" controls="controls" preload="auto" controlsList="nodownload" autoplay>
-<source src="/mymusiclyrics/Pamietaszbylajesien.mp3" type="audio/mpeg">
-Your browser does not support the audio element.</audio><br>
-<br>
 </div> <!-- end #container -->
 </div> <!-- end #content -->
 <div id="footer">
