@@ -10,9 +10,14 @@ Welcome to the aaa wiki!
 <!--  created 1996-10-10 -->
 
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="X-UA-Compatible" content="chrome=1" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" /> 
+<link rel="stylesheet" href="https://leonardito.com/styleall.css" type="text/css" />
+<link rel="shortcut icon" href="favicon.ico" />
+<script src="swfobject.js"></script>
+<meta name="author" content="leonardito.com" />
+<meta name="google-site-verification" content="pPmHvDl3L5VpHbxa1F7NznccyZRH2Kx3QYLkkYjh0-g" />
 <br>
 </head><body>
 <div id="wrapper">
