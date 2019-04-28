@@ -15,6 +15,7 @@ Welcome to the aaa wiki!
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
  
 <!-- <link rel="stylesheet" href="styledropdnmenuindex2019.css" /> -->
+<link rel="stylesheet" href="https://example.com/css/main.css">
 
 <link rel="stylesheet" href="https://leonardito.com/styleall.css" type="text/css" />
 <meta name="author" content="leonardito.com" />
