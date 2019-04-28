@@ -26,15 +26,6 @@ Welcome to the aaa wiki!
 
 <a href="https://leonardito.com/indexred.php">INDEX RED</a><br>
 
-
-</div> <!-- end #container -->
-</div> <!-- end #content -->
-<div id="footer">
-<br>
-<a target="_blank" href="http://www3.clustrmaps.com/counter/maps.php?url=http://leonardito.com" id="clustrMapsLink"><img src="http://www3.clustrmaps.com/counter/index2.php?url=http://leonardito.com" alt="" />
-</a><br>
-Click above and see other visitors on this site.<br>
-
 <div class="fb-share-button" data-href="https://facebook.com/plugins/like.php?" data-width="200" data-type="button_count"></div><br>
 <br>
 <br>	
@@ -43,7 +34,5 @@ Click above and see other visitors on this site.<br>
 </div>
 </div> <!-- end 'container' -->
 </div> <!-- end #content -->
-
-</div> <!-- end #footer -->
 </div> <!-- End #wrapper -->
 </body></html>
