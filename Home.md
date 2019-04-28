@@ -46,8 +46,6 @@ Click above and see other visitors on this site.<br>
 </div> <!-- end 'container' -->
 </div> <!-- end #content -->
 
-<a href="http://leonardito.com/dropdnmenu/dropdnmenuloc.php">
-<img src="../len36.jpg" width="36" height="36" alt="len"></a><br>
 </div> <!-- end #footer -->
 </div> <!-- End #wrapper -->
 </body></html>
